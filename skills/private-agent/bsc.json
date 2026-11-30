@@ -1,0 +1,120 @@
+{
+  "chainId": 56,
+  "agentIdContract": "0x60b9262456de011f7d15a54cdd8c48baaa8b022f",
+  "startBlock": 134659015,
+  "verifierSetId": "0xa69597208cee9230737f23b360e974e5fdaca7252a7b22733b56742432c035dd",
+  "assets": {
+    "USDC": {
+      "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+      "codehash": "0x56069ff2fd59ae482f7984aa894b6d3bc84cb910354dcda9cd6c828d61526914",
+      "pool": "0xE1C4669eE4bc0b1DE59ce2F126f4F5fa0F2cE1D8",
+      "publicDecimals": 18,
+      "noteDecimals": 6
+    },
+    "USDT": {
+      "address": "0x55d398326f99059fF775485246999027B3197955",
+      "codehash": "0x97a48aa4c129657440dafdacd4c836389734d28cc4a0ca7403e68da660a74a59",
+      "pool": "0xC4DD42046Cac5D8AD01Edba145bDa39280165808",
+      "publicDecimals": 18,
+      "noteDecimals": 6
+    },
+    "BNB": {
+      "wrapped": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "pool": "0xe61f4cB6658c381ACfb222E648A557177b58a143",
+      "gateway": "0x2aeF13609D6BD8392169727bD6aEBFBC754fF18c",
+      "publicDecimals": 18,
+      "noteDecimals": 8
+    }
+  },
+  "registry": "0x18d19118b651760fC937762148a006cc1B8d8a53",
+  "factory": "0x2F74ac9383b28C0953729609EA9239534ba811E8",
+  "feeGateway": "0x8eCe7Cc6E12A20e25d01E1B4b0380E9d4DFaC2fD",
+  "nativeGateway": "0x2aeF13609D6BD8392169727bD6aEBFBC754fF18c",
+  "indexer": "https://app-dev.plabs.online/bsc/indexer",
+  "relayer": "https://app-dev.plabs.online/bsc/relayer",
+  "circuits": {
+    "action": {
+      "action_final.zkey": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/action/action_final.zkey",
+        "sha256": "ffa86bc1ed84731df1d56b756b35e349a8ef01b1030423977e0499cdb600480e"
+      },
+      "action_js/action.wasm": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/action/action_js/action.wasm",
+        "sha256": "100edcd98f90e439ab788aaa20fb674718a74fbaa2c714dc55ad568346d30e4a"
+      }
+    },
+    "binding": {
+      "binding_final.zkey": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/binding/binding_final.zkey",
+        "sha256": "5422e7541bf257c12271c731fad104c3e86ccdf99df1c640fe7067e2e0814a48"
+      },
+      "binding_js/binding.wasm": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/binding/binding_js/binding.wasm",
+        "sha256": "0b72c20c86f1129fe24255132f996085dd2c9ca2022e675b3eef75ca7ad9ad3b"
+      }
+    },
+    "transfer_fee": {
+      "transfer_fee_js/transfer_fee.wasm": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/transfer_fee/transfer_fee_js/transfer_fee.wasm",
+        "sha256": "a527b1cafc56a754550757cfc21e5b5e6ccf0df544e255f145d4524c66ee8c4b"
+      },
+      "transfer_fee_final.zkey": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/transfer_fee/transfer_fee_final.zkey",
+        "sha256": "993da089514f09680627a47e3ecf8db69a48837cc33178d1af21be9def9c12c6"
+      }
+    },
+    "cmxconfirm_evm": {
+      "cmxconfirm_evm_final.zkey": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/cmxconfirm_evm/cmxconfirm_evm_final.zkey",
+        "sha256": "a06bf4d6d3482691513824b44033e87396db1b5fbe0db4d39a543b92d4724ced"
+      },
+      "cmxconfirm_evm_js/cmxconfirm_evm.wasm": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/cmxconfirm_evm/cmxconfirm_evm_js/cmxconfirm_evm.wasm",
+        "sha256": "0c1956b50a4788c6a352c77759fc095f385a817033b80029c9235aba756463c8"
+      }
+    },
+    "action_1155": {
+      "action_1155_js/action_1155.wasm": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/skill/297641395a9381b5f8c1dcaa7bd532309a041e440f5e65c1b3e6389c87a7c805/action_1155.wasm",
+        "sha256": "297641395a9381b5f8c1dcaa7bd532309a041e440f5e65c1b3e6389c87a7c805"
+      },
+      "action_1155_final.zkey": {
+        "url": "https://app-dev.plabs.online/bsc/groth16/skill/6ac160402549217497d2f5bafa9e736886220d23f8355c0f0736d1e9c6391ed8/action_1155_final.zkey",
+        "sha256": "6ac160402549217497d2f5bafa9e736886220d23f8355c0f0736d1e9c6391ed8"
+      }
+    }
+  },
+  "walletModule": {
+    "file": "wallet.mjs",
+    "sha256": "42968d8773ee44fbdb3edb6a20cd0db3cc4a9188f6e9ad494f2b9860b6a4f535"
+  },
+  "walletWasm": {
+    "file": "wallet_bg.wasm",
+    "sha256": "0c2ce58710c9cd14378e8d3e201f244838b882da6b261bea48188d9e4fdd50f7"
+  },
+  "rpc": "https://bsc-rpc.publicnode.com",
+  "poolCodehash": "0x383a933c3d68a5684762e3ab39ce311f78c59e0150c1f7b7a0657d786a23e99b",
+  "checkpoint": {
+    "number": 134621423,
+    "hash": "0xd3fdf334152d795b6607c0506bd27e874733e103128870644014e290b87fc7a4"
+  },
+  "gatewayCodehash": "0x34599dc8a7d6ac49308dd4d1e8f84fdc2cd546e2980e9542364812083cb20adc",
+  "feeGatewayCodehash": "0x383a933c3d68a5684762e3ab39ce311f78c59e0150c1f7b7a0657d786a23e99b",
+  "ecosystem": {
+    "coordinator": "0x62fc1c2949ae0809aa0b735b15157a5f9c3f9390",
+    "adapter": "0xbb74d30e161c0aab3697b92479a78cce18c61418",
+    "multiAssetPool": "0x1b5387f8307a7a114e44ae981dc5131dcbfe9248",
+    "assetRegistrar": "https://app-dev.plabs.online/bsc/asset-registrar",
+    "pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+    "sharesPool": "0xd4611dE793C7c3615DFb21F9471635E1dB47ab7d",
+    "session": "0x6A680C3EFa939B7FB0bf14E52ECfb6DfdA438d97",
+    "sessionHash": "0xec4fd3d77b23bb468184f4a5d6f913ee509666f6e974e3d59d304207f0e62335",
+    "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+    "exchange": "0x8BC070BEdAB741406F4B1Eb65A72bee27894B689",
+    "ephemeralCalls": "0x37b334d752779B7b14149d2F76aC9Ff00eB25818",
+    "ephemeralCallsHash": "0xdbf10eaa0ad5d1c178458faa4cdce83f17196470aa97d9a127ce7c06f1bc4834",
+    "coordinatorHash": "0x57829f7c7eca8be774f77a156a0cda8769c309c26cb65a1d674b1b49a13423ef",
+    "adapterHash": "0xea436deef0b3043e76da766f418f35c63e9fd1d2c7ab6e9de6461e7bf69ed400",
+    "multiAssetPoolHash": "0xc2c1f6e8a7c7a588977944fe01e59abceb0631ff54eaefcb6a09ddc1f1175ea0"
+  }
+}

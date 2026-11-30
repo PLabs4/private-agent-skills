@@ -1,0 +1,6 @@
+node_modules/
+!SKILL.md
+!bsc.json
+!package.json
+!package-lock.json
+!references/desktop-start.zh-CN.md
