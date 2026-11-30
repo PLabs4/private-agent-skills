@@ -2,7 +2,7 @@
   "chainId": 56,
   "agentIdContract": "0x60b9262456de011f7d15a54cdd8c48baaa8b022f",
   "startBlock": 134659015,
-  "verifierSetId": "0xa69597208cee9230737f23b360e974e5fdaca7252a7b22733b56742432c035dd",
+  "verifierSetId": "0x5dfe245a7ddad868febefeb54f4ccf7f18641b73b34a617037c9850fe5e4ed4a",
   "assets": {
     "USDC": {
       "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
