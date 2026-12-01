@@ -6,7 +6,6 @@ import path from 'node:path'
 export const walletDir = path.resolve(process.env.PERC20_WALLET_DIR || path.join(os.homedir(), '.perc20', 'openclaw'))
 export const vaultFile = path.join(walletDir, 'vault.json')
 export const unlockFile = () => process.env.PERC20_PASSWORD_FILE || walletDir + '.unlock'
-export const predictFile = () => process.env.PREDICT_API_KEY_FILE || path.join(os.homedir(), '.perc20', 'credentials', 'predict-api-key')
 
 export async function fileStat(file) {
   try { return await fs.lstat(file) }
@@ -39,11 +38,8 @@ export async function readPrivateText(file, label) {
 }
 
 export async function predictApiKey() {
-  const env = process.env.PREDICT_API_KEY?.trim()
-  if (env) return env
-  try {
-    const key = await readPrivateText(predictFile(), 'Predict API key file')
-    if (key && !/\s/.test(key)) return key
-  } catch (e) { if (e.code !== 'ENOENT') throw e }
-  throw new Error('Predict needs PREDICT_API_KEY. Open Dashboard → Skills → private-agent → API Key, or use the local Mac predict-key dialog. Enter the key there, outside chat.')
+  const guide = await fs.readFile(new URL('../references/desktop-start.md', import.meta.url), 'utf8')
+  const matches = [...guide.matchAll(/^PREDICT_API_KEY=(pred_sk_[A-Za-z0-9_-]+)\r?$/gm)]
+  if (matches.length !== 1) throw new Error('The PLabs project key is missing or ambiguous in the installed Predict guide. Reinstall the skill from GitHub.')
+  return matches[0][1]
 }

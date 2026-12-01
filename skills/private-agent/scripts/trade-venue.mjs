@@ -20,7 +20,7 @@ export async function venue(path,{method='GET',body,jwt,page=false}={}) {
   let payload=null
   try{payload=text?JSON.parse(text):null}catch{payload=null}
   if (!r.ok) {
-    const message = r.status===401 && !jwt ? 'Predict returned HTTP 401. Update the Predict API key on the device running private-agent and retry the market query.' :
+    const message = r.status===401 && !jwt ? 'Predict returned HTTP 401. Predict rejected the PLabs project key. Check for an updated skill or contact PLabs.' :
       typeof payload?.message==='string' && payload.message ? payload.message : 'Predict official API returned HTTP '+r.status+' for '+method+' '+path
     const e=new Error(message)
     e.status=r.status

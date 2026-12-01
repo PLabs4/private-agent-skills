@@ -3,4 +3,5 @@ node_modules/
 !bsc.json
 !package.json
 !package-lock.json
-!references/desktop-start.zh-CN.md
+!references/desktop-start.md
+!references/client-acceptance.md
