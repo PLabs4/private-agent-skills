@@ -1,6 +1,6 @@
 # Wallet and trading guide
 
-Install the Binance Agentic Wallet skill for the public wallet and the PLabs private agent skill for the privacy account. Open a chat in the same workspace where you installed them. This guide uses BNB Smart Chain mainnet (chain ID 56) with the app-dev services. Funded transactions on this network spend real assets. [Install for Cursor, Codex, Claude Code or OpenClaw](desktop-start.md)
+Install the Binance Agentic Wallet skill for the public wallet and the PLabs private agent skill for the privacy account. Open a chat in the same workspace where you installed them. This guide uses BNB Smart Chain mainnet (chain ID 56) with the PLabs production services at app.plabs.online. Funded transactions on this network spend real assets. [Install for Cursor, Codex, Claude Code or OpenClaw](desktop-start.md)
 
 ## Open or restore your wallet
 

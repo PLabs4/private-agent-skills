@@ -2,7 +2,7 @@
 
 Open the project in Cursor, Codex or Claude Code. For OpenClaw, use the workspace shown by `openclaw agents list --json`. Send this message in that agent's chat.
 
-> Install the PLabs private agent skill from https://github.com/PLabs4/private-agent-skills/tree/main/skills/private-agent into this agent. Install its dependencies and run its doctor.
+> Install the PLabs private agent skill from https://github.com/PLabs4/private-agent-skills/tree/mainnet/skills/private-agent into this agent. Install its dependencies and run its doctor.
 
 The agent needs Node.js 22 or later, npm and access to GitHub on the device that runs its tools. To connect a public wallet, also install the [Binance Agentic Wallet skill](https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/binance-agentic-wallet) and its `baw` CLI on that device.
 
@@ -11,7 +11,7 @@ The agent needs Node.js 22 or later, npm and access to GitHub on the device that
 Run this in the project or OpenClaw workspace, then select your client.
 
 ```sh
-npx skills add PLabs4/private-agent-skills/skills/private-agent
+npx skills add https://github.com/PLabs4/private-agent-skills/tree/mainnet/skills/private-agent
 ```
 
 | Client | Installer target | Directory relative to the workspace |
@@ -33,7 +33,7 @@ For all four clients sharing a workspace, run the following from the workspace r
 ```sh
 (
   set -eu
-  npx --yes skills@1.9.0 add PLabs4/private-agent-skills/skills/private-agent --skill private-agent -a cursor codex claude-code openclaw --copy -y
+  npx --yes skills@1.9.0 add https://github.com/PLabs4/private-agent-skills/tree/mainnet/skills/private-agent --skill private-agent -a cursor codex claude-code openclaw --copy -y
   for dir in .agents/skills/private-agent .claude/skills/private-agent skills/private-agent; do
     npm --prefix "$dir" ci --ignore-scripts --no-audit --no-fund
     node "$dir/scripts/setup.mjs" doctor

@@ -3,7 +3,7 @@ import fs from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 
-export const walletDir = path.resolve(process.env.PERC20_WALLET_DIR || path.join(os.homedir(), '.perc20', 'openclaw'))
+export const walletDir = path.resolve(process.env.PERC20_WALLET_DIR || path.join(os.homedir(), '.perc20', 'agent-mainnet'))
 export const vaultFile = path.join(walletDir, 'vault.json')
 export const unlockFile = () => process.env.PERC20_PASSWORD_FILE || walletDir + '.unlock'
 
